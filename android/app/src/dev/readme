@@ -1,0 +1,3 @@
+you need to add google-services.json in this android/app/dev/ directory for dev flavor
+
+google services is already configured in gradle
